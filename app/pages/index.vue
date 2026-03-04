@@ -2,18 +2,19 @@
 <template>
   <UContainer class="py-8 space-y-4">
     <div>
-      <UDrawer direction="right" :handle="false" :ui="{ content: 'max-w-md' }">
+      <UDrawer direction="right" :handle="false" :ui="{ content: 'max-w-md' }" close>
         <UButton label="Open drawer" />
 
-        <template #header>
+        <template #title>
           <h2 class="text-xl font-medium">Some fancy Drawer</h2>
         </template>
 
         <template #body>
           <div class="space-y-4">
             <ul class="list-disc list-inside">
-              <li>I close by dragging</li>
-              <li>I am not scrollable on mobile</li>
+              <li>I <u>do</u> close by dragging</li>
+              <li>I <u>dont</u> have a close button</li>
+              <li>I am <u>not</u> scrollable on mobile</li>
             </ul>
 
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet, aut!</p>
@@ -53,19 +54,19 @@
     </div>
 
     <div>
-      <USlideover direction="right" :handle="false">
+      <USlideover close>
         <UButton label="Open slideover" />
 
-        <template #header>
+        <template #title>
           <h2 class="text-xl font-medium">Some fancy Slideover</h2>
         </template>
 
         <template #body>
           <div class="space-y-4">
             <ul class="list-disc list-inside">
-              <li>I dont close by dragging</li>
-              <li>I dont close by swipe</li>
-              <li>I am scrollable on mobile</li>
+              <li>I <u>dont</u> close by dragging</li>
+              <li>I <u>dont</u> close by swipe</li>
+              <li>I <u>am</u> scrollable on mobile</li>
             </ul>
 
             <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Amet, aut!</p>
